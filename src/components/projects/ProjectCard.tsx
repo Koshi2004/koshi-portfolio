@@ -15,8 +15,13 @@ export function ProjectCard({ project, onOpen }: Props) {
   const extra = project.tech.length - MAX_TAGS;
 
   return (
-    <article className="flex h-full flex-col rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent">
-      <ProjectVisual project={project} />
+    <article
+      onClick={() => onOpen(project)}
+      className="card-hover group flex h-full cursor-pointer flex-col rounded-xl border border-border bg-surface p-5"
+    >
+      <div className="overflow-hidden rounded-lg [&>*]:transition-transform [&>*]:duration-500 group-hover:[&>*]:scale-105">
+        <ProjectVisual project={project} />
+      </div>
 
       <div className="mt-5 flex items-start justify-between gap-3">
         <h3 className="font-semibold leading-snug">{project.title}</h3>
@@ -29,27 +34,33 @@ export function ProjectCard({ project, onOpen }: Props) {
 
       <p className="mt-2 line-clamp-3 text-sm text-muted">{project.description}</p>
 
-      <ul className="mt-4 flex flex-wrap gap-2">
-        {project.tech.slice(0, MAX_TAGS).map((t) => (
-          <li key={t}>
-            <Tag>{t}</Tag>
-          </li>
-        ))}
-        {extra > 0 && (
-          <li>
-            <Tag>{`+${extra} more`}</Tag>
-          </li>
-        )}
-      </ul>
+      {project.tech.length > 0 && (
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {project.tech.slice(0, MAX_TAGS).map((t) => (
+            <li key={t}>
+              <Tag>{t}</Tag>
+            </li>
+          ))}
+          {extra > 0 && (
+            <li>
+              <Tag>{`+${extra} more`}</Tag>
+            </li>
+          )}
+        </ul>
+      )}
 
       <div className="mt-auto flex items-center justify-between gap-3 pt-5">
+        {/* The click bubbles up to the card, so keyboard users get the same action */}
         <button
           type="button"
-          onClick={() => onOpen(project)}
           aria-label={`View details: ${project.title}`}
           className="inline-flex min-h-10 items-center gap-1.5 text-sm font-medium text-accent hover:underline"
         >
-          View details <ArrowRight className="size-4" aria-hidden="true" />
+          View details
+          <ArrowRight
+            className="size-4 transition-transform group-hover:translate-x-1"
+            aria-hidden="true"
+          />
         </button>
 
         <div className="flex gap-2">
@@ -58,6 +69,7 @@ export function ProjectCard({ project, onOpen }: Props) {
               href={project.links.github}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
               aria-label={`${project.title} on GitHub (opens in a new tab)`}
               className={iconLink}
             >
@@ -69,6 +81,7 @@ export function ProjectCard({ project, onOpen }: Props) {
               href={project.links.demo}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
               aria-label={`${project.title} live demo (opens in a new tab)`}
               className={iconLink}
             >

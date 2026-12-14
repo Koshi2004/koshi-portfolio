@@ -10,7 +10,7 @@ export function Activities() {
           {activities.map((a) => (
             <li
               key={a.id}
-              className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 px-6 py-4"
+              className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 px-6 py-4 transition-colors hover:bg-surface-2"
             >
               <div>
                 <p className="font-medium">{a.role}</p>

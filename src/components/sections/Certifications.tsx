@@ -10,7 +10,7 @@ export function Certifications() {
         {certifications.map((c, i) => (
           <li key={c.id}>
             <Reveal delay={i * 0.05} className="h-full">
-              <article className="flex h-full items-start gap-4 rounded-xl border border-border bg-surface p-6 transition-colors hover:border-accent">
+              <article className="card-hover group flex h-full items-start gap-4 rounded-xl border border-border bg-surface p-6">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-surface-2 text-accent">
                   <Award className="size-5" aria-hidden="true" />
                 </span>

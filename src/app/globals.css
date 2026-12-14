@@ -76,6 +76,52 @@
   background-size: 24px 24px;
 }
 
+/* ---------- Interactive cards ---------- */
+@layer components {
+  .card-hover {
+    position: relative;
+    isolation: isolate;
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  /* Spotlight that follows the pointer (--mx / --my are set by CardGlow) */
+  .card-hover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    background: radial-gradient(
+      320px circle at var(--mx, 50%) var(--my, 50%),
+      color-mix(in srgb, var(--accent-solid) 20%, transparent),
+      transparent 70%
+    );
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 14px 32px -14px color-mix(in srgb, var(--accent-solid) 55%, transparent);
+  }
+
+  .card-hover:hover::before {
+    opacity: 1;
+  }
+}
+
+/* No lift on touch screens, and none for reduced-motion users */
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .card-hover:hover {
+    transform: none;
+  }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {

@@ -45,6 +45,7 @@ export const projects: Project[] = [
       "Playwright",
     ],
     links: {
+      github: "https://github.com/Koshi2004/MedSync",
       demo: "https://medsync-uom-ewephsdhgzcedhax.indiasouthcentral-01.azurewebsites.net",
     },
   },
@@ -68,6 +69,7 @@ export const projects: Project[] = [
       "node-cron",
       "Axios",
     ],
+    links: { github: "https://github.com/Koshi2004/SCED_Project" },
   },
   {
     slug: "pintos",
@@ -101,26 +103,38 @@ export const projects: Project[] = [
     description:
       "A modular 4-bit nanoprocessor with an extended 14-instruction ISA, ALU operations, register management, and FPGA deployment.",
     tech: ["VHDL", "Xilinx Vivado", "BASYS 3", "Artix-7 FPGA"],
-    links: { github: "https://github.com/HimathX/VHDL-4bit-NanoProcessor-FPGA" },
+    links: { github: "https://github.com/Koshi2004/Nano_Processor" },
   },
   {
-    slug: "student-performance-prediction",
-    title: "Student Performance Prediction",
-    status: "completed",
+    slug: "prognose",
+    title: "Prognose – Student Performance Prediction",
+    status: "in-progress",
     categories: ["ml-data", "backend"],
     visual: "curve",
     description:
-      "A machine learning project exploring student performance prediction using academic and personal features. Includes data preparation, model training, evaluation, and a FastAPI backend.",
+      "A machine learning project exploring student performance prediction using academic and personal features, covering data preparation, model training, evaluation, and a FastAPI backend.",
     tech: ["Python", "Pandas", "NumPy", "Scikit-learn", "Matplotlib", "FastAPI"],
+    links: { github: "https://github.com/Koshi2004/Prognose" },
   },
   {
-    slug: "sales-forecasting-pipeline",
-    title: "Sales Forecasting Data Pipeline",
+    slug: "handwritten-number-recognition",
+    title: "Handwritten Number Recognition",
+    status: "in-progress",
+    categories: ["ml-data"],
+    visual: "digits",
+    description: "A handwritten digit recognition project, currently in progress.",
+    tech: [], // add the real stack once confirmed
+    links: { github: "https://github.com/Koshi2004/Handwritten-Number-Recognition" },
+  },
+  {
+    slug: "forecastiq",
+    title: "ForecastIQ – Sales Forecasting Data Pipeline",
     status: "in-progress",
     categories: ["ml-data"],
     visual: "pipeline",
     description:
       "A data processing project involving CSV extraction, filtering, cleaning, validation, and time-series feature preparation for sales forecasting.",
     tech: ["Python", "Pandas", "NumPy", "Git", "Time-series data processing"],
+    links: { github: "https://github.com/Koshi2004/forecastiq" },
   },
 ];

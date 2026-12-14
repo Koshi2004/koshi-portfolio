@@ -55,7 +55,7 @@ export function Contact() {
                       "aria-label": `${label}: ${value} (opens in a new tab)`,
                     }
                   : { "aria-label": `${label}: ${value}` })}
-                className="group flex h-full items-center gap-4 rounded-xl border border-border bg-surface p-6 transition-colors hover:border-accent"
+                className="card-hover group flex h-full items-center gap-4 rounded-xl border border-border bg-surface p-6"
               >
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-surface-2 text-accent">
                   <Icon className="size-5" aria-hidden="true" />

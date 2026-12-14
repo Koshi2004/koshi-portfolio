@@ -13,7 +13,7 @@ export function Education() {
               className="absolute -left-[5.5px] top-2 size-2.5 rounded-full bg-accent-solid ring-4 ring-background"
             />
             <Reveal delay={i * 0.05}>
-              <article className="rounded-xl border border-border bg-surface p-6">
+              <article className="card-hover rounded-xl border border-border bg-surface p-6">
                 {entry.period && (
                   <p className="font-mono text-xs text-accent">{entry.period}</p>
                 )}

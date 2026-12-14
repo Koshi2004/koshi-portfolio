@@ -19,8 +19,8 @@ export function Achievements() {
           return (
             <li key={item.id}>
               <Reveal delay={i * 0.05} className="h-full">
-                <article className="flex h-full gap-4 rounded-xl border border-border bg-surface p-6 transition-colors hover:border-accent">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-surface-2 text-accent">
+                <article className="card-hover group flex h-full gap-4 rounded-xl border border-border bg-surface p-6">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-surface-2 text-accent transition-transform group-hover:scale-110">
                     <Icon className="size-5" aria-hidden="true" />
                   </span>
                   <div>

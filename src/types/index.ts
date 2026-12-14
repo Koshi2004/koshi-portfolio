@@ -1,6 +1,6 @@
 export type Category = "ml-data" | "backend" | "full-stack" | "systems-hardware";
 
-export type VisualKind = "schema" | "app" | "memory" | "chip" | "curve" | "pipeline";
+export type VisualKind = "schema" | "app" | "memory" | "chip" | "curve" | "pipeline" | "digits";
 
 export type Screenshot = {
   src: string; // path inside /public, e.g. "/projects/medsync/dashboard.png"

@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { site } from "@/data/site";
 import { siteUrl } from "@/lib/siteUrl";
+import { CardGlow } from "@/components/layout/CardGlow";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -58,6 +59,7 @@ export default function RootLayout({
     >
       <body className="bg-background font-sans text-foreground antialiased">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
+          <CardGlow />
           {children}
         </ThemeProvider>
       </body>

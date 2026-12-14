@@ -89,6 +89,38 @@ function Motif({ kind }: { kind: Project["visual"] }) {
           <path d="M75 80 H95 M150 80 H170 M225 80 H245" className="stroke-muted/60" />
         </>
       );
+        case "digits":
+      return (
+        <>
+          {[0, 1, 2, 3].flatMap((r) =>
+            [0, 1, 2, 3].map((c) => (
+              <rect
+                key={`${r}-${c}`}
+                x={50 + c * 22}
+                y={30 + r * 22}
+                width="18"
+                height="18"
+                rx="3"
+                className={
+                  [0, 1, 2, 3, 7, 11, 15].includes(r * 4 + c)
+                    ? "stroke-accent"
+                    : "stroke-muted/40"
+                }
+              />
+            )),
+          )}
+          <path d="M150 80 H190" className="stroke-muted/60" />
+          {[45, 80, 115].map((y) => (
+            <circle
+              key={y}
+              cx="230"
+              cy={y}
+              r="10"
+              className={y === 80 ? "stroke-accent" : "stroke-muted/60"}
+            />
+          ))}
+        </>
+      );
   }
 }
 

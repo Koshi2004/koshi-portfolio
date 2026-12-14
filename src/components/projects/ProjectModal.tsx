@@ -116,16 +116,18 @@ export function ProjectModal({ project, onClose }: Props) {
             </section>
           )}
 
-          <section>
-            <Heading>technologies</Heading>
-            <ul className="flex flex-wrap gap-2">
-              {project.tech.map((t) => (
-                <li key={t}>
-                  <Tag>{t}</Tag>
-                </li>
-              ))}
-            </ul>
-          </section>
+          {project.tech.length > 0 && (
+            <section>
+              <Heading>technologies</Heading>
+              <ul className="flex flex-wrap gap-2">
+                {project.tech.map((t) => (
+                  <li key={t}>
+                    <Tag>{t}</Tag>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <section>
             <Heading>links</Heading>
