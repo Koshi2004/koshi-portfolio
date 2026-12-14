@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Tailwind v4: tell "dark:" to follow the .dark class that next-themes sets on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Design tokens ---------- */
+:root {
+  /* Light theme */
+  --background: #f7f8fc;
+  --surface: #ffffff;
+  --surface-2: #eef0f8;
+  --border: rgb(15 21 48 / 0.12);
+  --foreground: #0f1530;
+  --muted: #525a7a;
+  --accent: #6d28d9;       /* accent text, links, icons */
+  --accent-solid: #6d28d9; /* button backgrounds */
+  --on-accent: #ffffff;
+}
+
+.dark {
+  --background: #0b1020;
+  --surface: #121933;
+  --surface-2: #19224a;
+  --border: rgb(255 255 255 / 0.09);
+  --foreground: #e6e8f2;
+  --muted: #98a2c3;
+  --accent: #a78bfa;
+  --accent-solid: #7c3aed;
+  --on-accent: #ffffff;
+}
+
+/* Expose the tokens to Tailwind as utilities: bg-surface, text-muted, border-border ... */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-solid: var(--accent-solid);
+  --color-on-accent: var(--on-accent);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ---------- Base styles ---------- */
+@layer base {
+  * {
+    border-color: var(--border); /* Tailwind v4 defaults borders to currentColor */
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* so the sticky navbar doesn't cover section titles */
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--accent-solid) 35%, transparent);
+  }
+}
+
+/* Subtle dot grid for the hero background */
+@utility bg-dot-grid {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--foreground) 14%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
