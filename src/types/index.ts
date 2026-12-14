@@ -13,6 +13,7 @@ export type Project = {
   slug: string;
   title: string;
   status: "completed" | "in-progress";
+  label?: string; // e.g. "Course Project", "Personal Project"
   categories: Category[];
   visual: VisualKind; // used for the placeholder when there is no screenshot
   description: string;

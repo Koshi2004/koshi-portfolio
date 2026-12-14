@@ -23,13 +23,18 @@ export function ProjectCard({ project, onOpen }: Props) {
         <ProjectVisual project={project} />
       </div>
 
-      <div className="mt-5 flex items-start justify-between gap-3">
-        <h3 className="font-semibold leading-snug">{project.title}</h3>
-        {project.status === "in-progress" && (
-          <span className="shrink-0 rounded-full border border-accent/50 px-2.5 py-0.5 font-mono text-xs text-accent">
-            In Progress
-          </span>
+      <div className="mt-5">
+        {project.label && (
+          <p className="mb-1 font-mono text-xs text-muted">{project.label}</p>
         )}
+        <div className="flex items-start justify-between gap-3">
+          <h3 className="font-semibold leading-snug">{project.title}</h3>
+          {project.status === "in-progress" && (
+            <span className="shrink-0 rounded-full border border-accent/50 px-2.5 py-0.5 font-mono text-xs text-accent">
+              In Progress
+            </span>
+          )}
+        </div>
       </div>
 
       <p className="mt-2 line-clamp-3 text-sm text-muted">{project.description}</p>

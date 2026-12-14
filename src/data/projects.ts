@@ -19,6 +19,7 @@ export const projects: Project[] = [
     slug: "medsync",
     title: "MedSync – Clinic Management System",
     status: "completed",
+    label: "Course Project · CS3043",
     categories: ["full-stack", "backend"],
     visual: "schema",
     description:
@@ -53,6 +54,7 @@ export const projects: Project[] = [
     slug: "sced",
     title: "Smart Campus Event Dashboard (SCED)",
     status: "completed",
+    label: "Course Project · CS1040",
     categories: ["full-stack"],
     visual: "app",
     description:
@@ -75,6 +77,7 @@ export const projects: Project[] = [
     slug: "pintos",
     title: "Pintos – Operating System Kernel Implementation",
     status: "completed",
+    label: "Course Project · CS2043",
     categories: ["systems-hardware"],
     visual: "memory",
     description:
@@ -98,6 +101,7 @@ export const projects: Project[] = [
     slug: "nanoprocessor",
     title: "4-Bit NanoProcessor – VHDL FPGA Implementation",
     status: "completed",
+    label: "Course Project · CS1050",
     categories: ["systems-hardware"],
     visual: "chip",
     description:
@@ -109,6 +113,7 @@ export const projects: Project[] = [
     slug: "prognose",
     title: "Prognose – Student Performance Prediction",
     status: "in-progress",
+    label: "Personal Project",
     categories: ["ml-data", "backend"],
     visual: "curve",
     description:
@@ -120,6 +125,7 @@ export const projects: Project[] = [
     slug: "handwritten-number-recognition",
     title: "Handwritten Number Recognition",
     status: "in-progress",
+    label: "Personal Project",
     categories: ["ml-data"],
     visual: "digits",
     description: "A handwritten digit recognition project, currently in progress.",
@@ -130,6 +136,7 @@ export const projects: Project[] = [
     slug: "forecastiq",
     title: "ForecastIQ – Sales Forecasting Data Pipeline",
     status: "in-progress",
+    label: "Personal Project",
     categories: ["ml-data"],
     visual: "pipeline",
     description:

@@ -8,15 +8,8 @@ export type Achievement = {
   icon: AchievementIcon;
 };
 
+// Same order as the CV.
 export const achievements: Achievement[] = [
-  {
-    id: "deploysprint",
-    title: "Finalist – DeploySprint 2026",
-    meta: "Team BlackOps",
-    description:
-      "Hands-on experience with Git branching, pull requests, Docker, GitHub Actions, Azure VPS, and live deployment workflows.",
-    icon: "rocket",
-  },
   {
     id: "presidents-award",
     title: "President's Award for G.C.E. Advanced Level Super Merit",
@@ -24,15 +17,18 @@ export const achievements: Achievement[] = [
     icon: "award",
   },
   {
-    id: "mahapola",
-    title: "Mahapola Higher Education Scholarship",
-    icon: "graduation",
+    id: "maths-quiz",
+    title: "Mathematics Quiz Competition",
+    meta: "2023",
+    description: "National Level – Northern Province, Second Place",
+    icon: "calculator",
   },
   {
-    id: "maths-quiz",
-    title: "Mathematics Quiz Competition – National Level",
-    meta: "2023",
-    description: "Northern Province, Second Place",
-    icon: "calculator",
+    id: "deploysprint",
+    title: "Finalist – DeploySprint 2026",
+    meta: "Team BlackOps",
+    description:
+      "Hands-on experience with Git branching, pull requests, Docker, GitHub Actions, Azure VPS, and live deployment workflows.",
+    icon: "rocket",
   },
 ];

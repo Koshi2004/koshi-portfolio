@@ -17,7 +17,7 @@ export const certifications: Certification[] = [
   },
   {
     id: "hackerrank-java-python",
-    title: "Java and Python",
+    title: "Java & Python",
     issuer: "HackerRank",
   },
   {

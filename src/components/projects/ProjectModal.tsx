@@ -46,6 +46,9 @@ export function ProjectModal({ project, onClose }: Props) {
       <div>
         <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-border bg-surface p-6">
           <div>
+            {project.label && (
+              <p className="mb-1 font-mono text-xs text-muted">{project.label}</p>
+            )}
             <h2 id={titleId} className="text-xl font-semibold leading-snug">
               {project.title}
             </h2>
