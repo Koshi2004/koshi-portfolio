@@ -67,7 +67,7 @@ export function Hero() {
             </a>
             {site.cv && (
               <a
-                href={site.cv}
+                href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${site.cv}`}
                 download
                 className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border bg-surface px-4 text-sm font-medium transition-colors hover:border-accent"
               >

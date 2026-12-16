@@ -5,7 +5,7 @@ const isGithubPages = process.env.GITHUB_PAGES === "true";
 const nextConfig: NextConfig = {
   ...(isGithubPages && {
     output: "export",
-    basePath: "/koshi-portfolio",   // unga GitHub repo name
+    basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? "",
     images: { unoptimized: true },
     trailingSlash: true,
   }),
