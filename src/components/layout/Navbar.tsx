@@ -45,13 +45,13 @@ export function Navbar() {
                 href={`#${item.id}`}
                 aria-current={active === item.id ? "true" : undefined}
                 className={cn(
-                  "rounded-md px-3 py-2 text-sm transition-colors hover:text-foreground",
+                  "relative rounded-md px-3 py-2 text-sm transition-colors hover:text-foreground",
                   active === item.id ? "text-foreground" : "text-muted",
                 )}
               >
                 {item.label}
                 {active === item.id && (
-                  <span className="mt-0.5 block h-0.5 rounded-full bg-accent-solid" />
+                  <span className="absolute inset-x-3 bottom-0 h-0.5 rounded-full bg-accent-solid" />
                 )}
               </a>
             </li>

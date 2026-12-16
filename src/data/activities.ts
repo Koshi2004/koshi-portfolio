@@ -17,7 +17,7 @@ export const activities: Activity[] = [
     id: "aiesec",
     role: "Member",
     organisation: "AIESEC",
-    period: "Present", // put "YYYY – Present" once the joining year is confirmed
+    period: "2025 – Present",
   },
   {
     id: "tamil-literary",

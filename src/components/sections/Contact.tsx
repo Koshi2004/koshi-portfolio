@@ -37,7 +37,7 @@ export function Contact() {
     <Section id="contact" index="08" title="Contact">
       <Reveal>
         <p className="max-w-prose text-lg text-muted">
-          I'm always happy to talk about projects, ideas, or opportunities to learn and
+          I&apos;m always happy to talk about projects, ideas, or opportunities to learn and
           build. The best way to reach me is by email or LinkedIn.
         </p>
       </Reveal>

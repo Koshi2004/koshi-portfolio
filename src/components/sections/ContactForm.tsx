@@ -63,7 +63,7 @@ export function ContactForm() {
         </span>
         <div>
           <h3 className="text-lg font-semibold">Send a message</h3>
-          <p className="text-sm text-muted">I'll get back to you by email.</p>
+          <p className="text-sm text-muted">I&apos;ll get back to you by email.</p>
         </div>
       </div>
 

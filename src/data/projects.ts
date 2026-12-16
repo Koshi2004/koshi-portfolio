@@ -17,6 +17,7 @@ export const categoryOrder: Category[] = [
 export const projects: Project[] = [
   {
     slug: "medsync",
+    screenshots: [{ src: "/projects/medsync.png", alt: "MedSync home page", width: 1280, height: 640 }],
     title: "MedSync – Clinic Management System",
     status: "completed",
     label: "Course Project · CS3043",
@@ -99,6 +100,7 @@ export const projects: Project[] = [
   },
   {
     slug: "nanoprocessor",
+    screenshots: [{ src: "/projects/nanoprocessor.png", alt: "NanoProcessor schematic in Vivado", width: 1895, height: 750 }],
     title: "4-Bit NanoProcessor – VHDL FPGA Implementation",
     status: "completed",
     label: "Course Project · CS1050",

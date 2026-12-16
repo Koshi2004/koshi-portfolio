@@ -130,7 +130,7 @@ export function ProjectVisual({ project }: { project: Project }) {
   if (shot) {
     return (
       <Image
-        src={shot.src}
+        src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${shot.src}`}
         alt={shot.alt}
         width={shot.width}
         height={shot.height}
