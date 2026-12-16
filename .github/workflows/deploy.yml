@@ -26,6 +26,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
+          GITHUB_PAGES: "true" 
           NEXT_PUBLIC_BASE_PATH: /koshi-portfolio
           NEXT_PUBLIC_SITE_URL: https://koshi2004.github.io/koshi-portfolio
           NEXT_PUBLIC_WEB3FORMS_KEY: ${{ secrets.WEB3FORMS_KEY }}
