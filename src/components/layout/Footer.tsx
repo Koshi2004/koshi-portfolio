@@ -1,20 +1,11 @@
-import { cacheLife } from "next/cache";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/BrandIcons";
 import { site } from "@/data/site";
 
 const iconLink =
   "inline-flex size-10 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:border-accent hover:text-foreground";
 
-// "use cache" lets Next.js compute this once and reuse it,
-// so reading the current date is allowed during prerendering.
-async function getCurrentYear() {
-  "use cache";
-  cacheLife("days");
-  return new Date().getFullYear();
-}
-
-export async function Footer() {
-  const year = await getCurrentYear();
+export function Footer() {
+  const year = new Date().getFullYear();
 
   return (
     <footer className="border-t border-border">
