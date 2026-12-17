@@ -9,8 +9,8 @@ type ButtonProps = {
 };
 
 const base =
-  "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium transition-colors";
-
+  "group inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium transition duration-300 hover:shadow-lg motion-safe:hover:-translate-y-1 motion-safe:active:translate-y-0";
+  
 const variants = {
   primary: "bg-accent-solid text-on-accent hover:brightness-110",
   secondary: "border border-border bg-surface text-foreground hover:border-accent",

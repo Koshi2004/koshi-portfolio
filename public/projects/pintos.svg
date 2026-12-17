@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <rect x="440" y="130" width="320" height="220" rx="18" fill="none" stroke="#2dd4bf" stroke-width="10"/>
+  <path d="M490 200l50 40-50 40M570 285h90" fill="none" stroke="#2dd4bf" stroke-width="12"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="480" font-size="64" font-weight="bold" fill="#fff">Pintos OS Kernel</text>
+    <text x="600" y="545" font-size="32" fill="#94a3b8">C · x86 · QEMU</text>
+  </g>
+</svg>

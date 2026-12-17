@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <path d="M420 110v250h370" fill="none" stroke="#475569" stroke-width="8"/>
+  <path d="M430 320l70-60 60 30 80-90 50 30" fill="none" stroke="#34d399" stroke-width="12"/>
+  <path d="M690 230l90-100" fill="none" stroke="#34d399" stroke-width="12" stroke-dasharray="20 14"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="480" font-size="64" font-weight="bold" fill="#fff">ForecastIQ</text>
+    <text x="600" y="545" font-size="32" fill="#94a3b8">Sales Forecasting Data Pipeline</text>
+  </g>
+</svg>

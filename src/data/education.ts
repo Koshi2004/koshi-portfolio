@@ -4,6 +4,7 @@ export type EducationEntry = {
   institution?: string;
   period?: string;
   details: string[];
+  year?: String;
 };
 
 // Newest first. To add CGPA later, put it in `details` for "uom" once verified.
@@ -19,6 +20,7 @@ export const education: EducationEntry[] = [
     id: "al",
     title: "G.C.E. Advanced Level – Physical Science",
     institution: "Jaffna Vembadi Girls' High School",
+    year: "2023",
     details: [
       "Subjects: Combined Mathematics, Physics, Chemistry",
       "3 Distinctions",
@@ -29,6 +31,8 @@ export const education: EducationEntry[] = [
   {
     id: "ol",
     title: "G.C.E. Ordinary Level",
+    institution: "Jaffna Vembadi Girls' High School",
+    year: "2020",
     details: ["9 Distinctions"],
   },
 ];

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <rect x="470" y="110" width="260" height="260" rx="20" fill="none" stroke="#475569" stroke-width="8"/>
+  <path d="M535 170h130l-85 145" fill="none" stroke="#fbbf24" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="480" font-size="58" font-weight="bold" fill="#fff">Handwritten Number Recognition</text>
+    <text x="600" y="545" font-size="32" fill="#94a3b8">Machine Learning</text>
+  </g>
+</svg>

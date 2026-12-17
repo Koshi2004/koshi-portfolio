@@ -12,6 +12,6 @@ export const about = {
     { label: "University", value: "University of Moratuwa" },
     { label: "Degree", value: "B.Sc. Engineering (Hons) in Computer Science and Engineering" },
     { label: "Intake", value: "2024" },
-    { label: "Location", value: "Sri Lanka" },
+    { label: "Location", value: "Colombo" },
   ],
 } as const;

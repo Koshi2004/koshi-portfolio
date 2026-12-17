@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <rect x="480" y="120" width="240" height="240" rx="48" fill="none" stroke="#2dd4bf" stroke-width="10"/>
+  <path d="M570 170h60v40h40v60h-40v40h-60v-40h-40v-60h40z" fill="#2dd4bf"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="480" font-size="64" font-weight="bold" fill="#fff">MedSync</text>
+    <text x="600" y="545" font-size="32" fill="#94a3b8">Clinic Management System</text>
+  </g>
+</svg>

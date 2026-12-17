@@ -11,7 +11,7 @@ type Status = "idle" | "sending" | "success" | "error";
 
 const label = "block font-mono text-xs uppercase tracking-wide text-muted";
 const field =
-  "mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted/70 transition-colors focus:border-accent";
+  "mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted/70 transition hover:border-accent/50 focus:border-accent focus:ring-2 focus:ring-accent/30";
 
 export function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -138,9 +138,12 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-8 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-accent-solid px-5 text-sm font-medium text-on-accent transition hover:brightness-110 disabled:opacity-60"
+        className="group mt-8 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-accent-solid px-5 text-sm font-medium text-on-accent transition duration-300 enabled:hover:shadow-lg enabled:hover:brightness-110 motion-safe:enabled:hover:-translate-y-0.5 disabled:opacity-60"
       >
-        <Send className="size-4" aria-hidden="true" />
+        <Send
+          className="size-4 transition-transform motion-safe:group-enabled:group-hover:-translate-y-0.5 motion-safe:group-enabled:group-hover:translate-x-1"
+          aria-hidden="true"
+        />
         {status === "sending" ? "Sending..." : "Send message"}
       </button>
 

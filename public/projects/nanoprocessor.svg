@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <g fill="none" stroke="#a78bfa" stroke-width="10">
+    <rect x="490" y="130" width="220" height="220" rx="16"/>
+    <rect x="550" y="190" width="100" height="100"/>
+    <path d="M540 130V90M600 130V90M660 130V90M540 390v-40M600 390v-40M660 390v-40M450 180h40M450 240h40M450 300h40M710 180h40M710 240h40M710 300h40"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="480" font-size="64" font-weight="bold" fill="#fff">4-Bit NanoProcessor</text>
+    <text x="600" y="545" font-size="32" fill="#94a3b8">VHDL · Vivado · BASYS 3</text>
+  </g>
+</svg>

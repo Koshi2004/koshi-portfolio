@@ -5,11 +5,11 @@ export const site = {
   role: "Computer Science & Engineering Undergraduate",
   focus: "Exploring Machine Learning, Data Science & Backend Development",
   intro:
-    "I'm a Computer Science and Engineering undergraduate at the University of Moratuwa. I enjoy building practical software, working with data, and learning new technologies by making hands-on projects.",
+    "I enjoy building practical software, working with data, and learning new technologies by making hands-on projects.",
   email: "rakukoshi@gmail.com",
   github: "https://github.com/Koshi2004",
   linkedin: "https://www.linkedin.com/in/koshika-rakumar-732b33336/",
-  cv: "/cv/Koshika-Rakumar-CV.pdf" as string | null,
+  cv: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/cv/Koshika-Rakumar-CV.pdf` as string | null,
 } as const;
 
 export const navItems = [

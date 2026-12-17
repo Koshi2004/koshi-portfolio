@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <g fill="none" stroke="#60a5fa" stroke-width="10">
+    <rect x="470" y="130" width="260" height="230" rx="20"/>
+    <path d="M470 195h260M535 100v60M665 100v60"/>
+  </g>
+  <path d="M550 275l35 35 70-70" fill="none" stroke="#60a5fa" stroke-width="16"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="480" font-size="58" font-weight="bold" fill="#fff">Smart Campus Event Dashboard</text>
+    <text x="600" y="545" font-size="32" fill="#94a3b8">Events and Alerts System</text>
+  </g>
+</svg>

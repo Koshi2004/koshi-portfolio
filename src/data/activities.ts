@@ -8,12 +8,6 @@ export type Activity = {
 // Same order as the CV.
 export const activities: Activity[] = [
   {
-    id: "mora-exams",
-    role: "Volunteer",
-    organisation: "Mora Exams, University of Moratuwa",
-    period: "2024 – 2026",
-  },
-  {
     id: "aiesec",
     role: "Member",
     organisation: "AIESEC",
@@ -24,6 +18,12 @@ export const activities: Activity[] = [
     role: "Member",
     organisation: "Tamil Literary Association, University of Moratuwa",
     period: "2025 – Present",
+  },
+   {
+    id: "mora-exams",
+    role: "Volunteer",
+    organisation: "Mora Exams, University of Moratuwa",
+    period: "2024 – 2026",
   },
   {
     id: "prefect",

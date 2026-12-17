@@ -5,7 +5,7 @@ import { GithubIcon, LinkedinIcon } from "@/components/ui/BrandIcons";
 import { HeroVisual } from "./HeroVisual";
 
 const socialLink =
-  "inline-flex size-11 items-center justify-center rounded-lg border border-border bg-surface text-muted transition-colors hover:border-accent hover:text-foreground";
+  "inline-flex size-11 items-center justify-center rounded-lg border border-border bg-surface text-muted transition duration-300 hover:border-accent hover:text-foreground hover:shadow-lg motion-safe:hover:-translate-y-1";
 
 export function Hero() {
   return (
@@ -39,8 +39,7 @@ export function Hero() {
 
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="#projects">
-              Explore Projects <ArrowRight className="size-4" aria-hidden="true" />
-            </Button>
+                Explore Projects <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />            </Button>
             <Button href="#contact" variant="secondary">
               <Mail className="size-4" aria-hidden="true" /> Contact Me
             </Button>
@@ -69,9 +68,9 @@ export function Hero() {
               <a
                 href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${site.cv}`}
                 download
-                className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border bg-surface px-4 text-sm font-medium transition-colors hover:border-accent"
+                className="group inline-flex min-h-11 items-center gap-2 rounded-lg border border-border bg-surface px-4 text-sm font-medium transition duration-300 hover:border-accent hover:shadow-lg motion-safe:hover:-translate-y-1"
               >
-                <Download className="size-4" aria-hidden="true" /> Download CV
+              <Download className="size-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" /> Download CV
               </a>
             )}
           </div>

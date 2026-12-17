@@ -34,7 +34,7 @@ export function Navbar() {
           aria-label={`${site.name}, back to top`}
           className="font-mono text-lg font-semibold tracking-tight"
         >
-          {site.initials}
+            {site.shortName}
           <span className="text-accent">.</span>
         </a>
 
